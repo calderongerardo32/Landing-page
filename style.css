@@ -1,0 +1,270 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: sans-serif;
+    color: black;
+    background-color: white;
+    line-height: 1.6;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+h1, h2, h3, h4 {
+    font-family: sans-serif;
+    color: #A83338;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+.site-header {
+    background-color: #A83338;
+    padding: 1rem 0;
+    border-bottom: 2px solid #f0f0f0;
+}
+
+.site-header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 2rem;
+    color: white;
+    font-weight: 700;
+}
+
+.search-bar {
+display: flex;
+width: 100%;
+max-width: 500px;
+}
+
+.search-bar input {
+width: 100%;
+background-color: #5f0f13;
+padding: 0.75rem;
+border: 1px solid;
+border-radius: 5px 0 0 5px;
+font-size: 1rem;
+}
+
+.search-bar button {
+padding: 0.75rem 1rem;
+border: none;
+background-color: #5f0f13;
+color: white;
+border-radius: 0 5px 5px 0;
+cursor: pointer;
+font-size: 1rem;
+}
+
+.main-nav ul {
+    list-style: none;
+    background-color: #f1f1f1;
+    justify-content: center;
+    text-align: center;
+    display: flex;
+    gap: 10rem;
+}
+
+.main-nav a {
+    text-decoration: none;
+    color: #333333;
+    font-weight: 600;
+    font-size: 1rem;
+    padding-bottom: 5px;
+    transition: color 0.3s ease, border-bottom-color 0.3s ease;
+}
+
+.main-nav a:hover, .main-nav a.active {
+    color: #A83338;
+    border-color: 2px solid #A83338;
+}
+
+.hero {
+    background-color: #ad1614;
+    background-size: cover;
+    background-position: center;
+    color: white;
+    padding: 6rem 0;
+    text-align: center;
+}
+
+.hero-content h2 {
+    font-size: 2.8rem;
+    color: white;
+    margin-bottom: 1rem;
+}
+
+.hero-content h3 {
+    font-size: 2.2rem;
+    color: white;
+    margin-bottom: 1rem;
+}
+
+.hero-content p {
+    font-size: 1.2rem;
+    color: black;
+    margin-bottom: 2rem;
+}
+
+.btn {
+    background-color: #E53935;
+    color: white;
+    padding: 0.8rem 2rem;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: 700;
+    transition: background-color 0.3s ease;
+}
+
+.btn:hover {
+    background-color: #c0302c;
+}
+
+.description, .featured-categories {
+    padding: 3rem 0;
+    color: black;
+    text-align: center;
+}
+
+.description h2, .featured-categories h2, .page-title {
+    font-size: 2.2rem;
+    color: black;
+    margin-bottom: 2rem;
+}
+
+.category-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.category-card {
+    background-color: white;
+    justify-items: center;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}
+
+.category-card:hover {
+    transform: translateY(-5px);
+}
+
+.category-card h3 {
+    padding: 1rem;
+}
+
+.page-content {
+    padding: 3rem 0;
+}
+
+.full-category-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+.category-card-full {
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 1rem;
+    text-align: center;
+}
+
+.category-card-full img {
+    border-radius: 8px;
+    margin-bottom: 1rem;
+}
+
+.offers-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+}
+
+.offer-item {
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 1.5rem;
+    text-align: center;
+    background-color: #fff9f9;
+}
+
+.offer-item img {
+    margin-bottom: 1rem;
+    border-radius: 8px;
+}
+
+.price-before {
+    text-decoration: line-through;
+    color: #999;
+}
+
+.price-now {
+    color: #E53935;
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin: 0.5rem 0;
+}
+
+.btn-small {
+    background-color: #E53935;
+    color: white;
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: 600;
+    display: inline-block;
+    margin-top: 1rem;
+    transition: background-color 0.3s ease;
+}
+
+.btn-small:hover {
+    background-color: #A83338;
+}
+
+.site-footer {
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 2rem 0;
+    margin-top: 3rem;
+}
+
+@media (max-width: 768px) {
+    .site-header .container {
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    .main-nav ul {
+        gap: 1rem;
+        justify-content: center;
+        width: 100%;
+    }
+
+    .hero-content h2 {
+        font-size: 2rem;
+    }
+
+    .category-grid {
+        grid-template-columns: 1fr;
+    }
+}
